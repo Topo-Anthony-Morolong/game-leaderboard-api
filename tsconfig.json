@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+ 
+  "target": "es5",
+  "outDir": "dist",
+  "strict": true,
+  "experimentalDecorators": true,
+  "forceConsistentCasingInFileNames": true,
+
+  "emitDecoratorMetadata": true
+  
+}
+
+}
